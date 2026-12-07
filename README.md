@@ -32,6 +32,7 @@ I've designed, implemented, and deployed web and mobile applications across Web,
 ![HTML](assets/skills/html.svg)
 ![CSS](assets/skills/css.svg)
 ![SQL](assets/skills/sql.svg)
+![HCL](assets/skills/hcl.svg)
 
 ### Frontend | Web & Mobile
 
